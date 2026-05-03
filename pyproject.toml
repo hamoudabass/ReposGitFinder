@@ -1,0 +1,7 @@
+[project]
+name = "repos-git"
+version = "0.1.0"
+description = "This program allows you to check your PC's desktop and verify all folders containing a .git extension and find their status."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
