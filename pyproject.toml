@@ -1,6 +1,6 @@
 [project]
 name = "reposgitfinder"
-version = "0.1.0"
+version = "0.1.1"
 description = "Instantly scan your Desktop for Git repositories and check their status at a glance."
 readme = "README.md"
 requires-python = ">=3.14"

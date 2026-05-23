@@ -1,7 +1,18 @@
+from pathlib import Path
 import os
 import subprocess
 
-DESKTOP_PATH = os.path.expanduser("~/Desktop")
+# Find path for Desktop according for different os
+
+home = Path.home()
+
+possible = ["Desktop","Bureau"]
+
+for name in possible:
+    path = home / name
+    if path.exists():
+        DESKTOP_PATH = path
+        break
 
 # Verifie si c'est un dossier dossier git
 def is_git_repo(path):
